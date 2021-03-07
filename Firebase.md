@@ -3,7 +3,7 @@
 2. If you are planning on using MoveToCode for your own purposes, create a new Firebase project [here] (https://console.firebase.google.com/), following the given steps on the Firebase console.
 3. Import the SDK setup and configuration files, google-services.json for Android and GoogleService-Info.plist for iOS, into your Unity Assets folder. Create a Data folder under Assets and place the two files there. Note: It is not necessary to create a separate folder under Assets as long as the configuration files are under Assets. 
 4. Reopen your Unity project to allow changes to execute.
-5. Download Firebase Unity SDK zip file from [here Step 4](https://firebase.google.com/download/unity) and unzip the file.
+5. Download Firebase Unity SDK zip file from [here](https://firebase.google.com/download/unity) and unzip the file.
 6. In Unity project, go to Assets->Import Package->Custom Package. Import any desired Firebase packages. This particular Unity project uses Firebase Storage from the dotnet4 folder.
 7. If prompted, enable Analytics for External Dependency Manager.
 
