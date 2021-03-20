@@ -1,5 +1,5 @@
 # Adding Firebase Unity Packages to Allow for Local Unity Development
-0. Open up MoveToCode Unity porject if you have not already
+0. Open up MoveToCode Unity project if you have not already
 1. Download the Firebase zip folder from [here](https://firebase.google.com/download/unity) and unzip the file.
 2. Navigate to `firebase_unity_sdk -> dotnet4`
 3. Here you will need to just double click 2 unity packages of `FirebaseFirestore.unitypackage` and `FirebaseStorage.unitypackage`
