@@ -21,7 +21,7 @@ Next, navigate to the UnityFramework target.
 In UnityFramework, under the Signing and Capabilities section, update the team for All.
 ![](https://drive.google.com/file/d/1NzUzEZZZMyKYr_7YohzJwsAeGzAnHTpJ/view?usp=sharing)
 
-You will also need to add GameKit.framework under `UnityFramework`
+You will also need to add `GameKit.framework` under `UnityFramework`. Image below is after a failed compilation and then correctly adding `GameKit.framework`
 ![](https://user-images.githubusercontent.com/15292506/112066473-a1d2e000-8b23-11eb-8c0f-4ad5638c3fbe.png)
 
 Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code! 
