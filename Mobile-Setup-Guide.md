@@ -20,4 +20,12 @@ Enable "automatically manage signing" and select your team, this will also updat
 Next, navigate to the UnityFramework target.
 In UnityFramework, under the Signing and Capabilities section, update the team for All.
 ![](https://drive.google.com/file/d/1NzUzEZZZMyKYr_7YohzJwsAeGzAnHTpJ/view?usp=sharing)
-Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code! If the project builds on your iPhone, but your device is unable to open the application, approve the app by going to settings → general → device management
+
+
+You will also need to add GameKit.framework under `UnityFramework`
+
+Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code! 
+
+
+
+If the project builds on your iPhone, but your device is unable to open the application, approve the app by going to settings → general → device management
