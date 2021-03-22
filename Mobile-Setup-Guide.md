@@ -15,11 +15,11 @@ Once you have your project on XCode, you will need to adjust a few quick setting
 Navigate to the Signing and Capabilities menu and select Unity-IPhone as your target
 Update the team and bundle identifier for All. You can do this by adding characters to the end of the existing Bundle Identifier.
 Enable "automatically manage signing" and select your team, this will also update your Signing Certificate for you
-![](https://drive.google.com/file/d/1HjuQzE0X3-UWwDuwKE9-18gsZjs5MeUI/view?usp=sharing)
+![](https://user-images.githubusercontent.com/15292506/112066709-10b03900-8b24-11eb-952a-ce42faef4ba0.png)
 
 Next, navigate to the UnityFramework target.
 In UnityFramework, under the Signing and Capabilities section, update the team for All.
-![](https://drive.google.com/file/d/1NzUzEZZZMyKYr_7YohzJwsAeGzAnHTpJ/view?usp=sharing)
+![](https://user-images.githubusercontent.com/15292506/112066715-1279fc80-8b24-11eb-8882-eeaf0ad62dd0.png)
 
 You will also need to add `GameKit.framework` under `UnityFramework`. Image below is after a failed compilation and then correctly adding `GameKit.framework`
 ![](https://user-images.githubusercontent.com/15292506/112066473-a1d2e000-8b23-11eb-8c0f-4ad5638c3fbe.png)
