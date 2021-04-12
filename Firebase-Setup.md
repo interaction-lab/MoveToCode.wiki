@@ -19,5 +19,5 @@
 - If you receive the error "Generation of the Firebase Android resource file google-services.xml from Assets/Data/GoogleService-Info.plist failed," go to your Firebase project and create a Realtime Database. Reimport the google-services.json and GoogleService-Info.plist files by downloading them again from the Firebase console and replace them in the Assets folder.
 - Make sure your project identifiers for your Firebase project correctly matches your bundle identifiers for iOS and Android on Unity.
 - When pushing to GitHub, if you receive an error about large files and potentially not being able to commit further changes, make sure you have added Firebase to .gitignore. It is also suggested to .gitignore your configuration files if you want others to set up their own Firebase project to host its configuration and data.     
-
+- If the your app could not locate configuration file: 'GoogleService-Info.plist', which is needed for your Firebase project, make sure you you add 'GoogleService-Info.plist' to your build and double click on that file and make sure your project is included on the Target Membership. Refer to this [issue](https://github.com/firebase/quickstart-ios/issues/5) for more info.
 
