@@ -3,13 +3,13 @@
 1. Download the Firebase zip folder from [here](https://firebase.google.com/download/unity) and unzip the file.
 2. Navigate to `firebase_unity_sdk -> dotnet4`
 3. Here you will need to just double click 2 unity packages of `FirebaseFirestore.unitypackage` and `FirebaseStorage.unitypackage`. In order to build, you will also want to install `FirebaseAuth.unitypackage`. Note these all take awhile to import even on high end hardware.
-4. Do not enable analystics and you can accept all proposed deletions of obsolete files
+4. Do not enable analytics and you can accept all proposed deletions of obsolete files
 5. You should be able to hit play now :)
 
 # Adding Firebase to Project
 1. Include “Assets/Data” and “Assets/Firebase” into .gitignore if not there yet. This will ignore some Firebase files that are too large to be pushed to GitHub.
 2. If you are planning on using MoveToCode for your own purposes, create a new Firebase project [here](https://console.firebase.google.com/), following the given steps on the Firebase console.
-3. Import the SDK setup and configuration files, google-services.json for Android and GoogleService-Info.plist for iOS, into your Unity Assets folder. Create a Data folder under Assets and place the two files there. Note: It is not necessary to create a separate folder under Assets as long as the configuration files are under Assets. 
+3. Import the SDK setup and configuration files, google-services.json for Android and GoogleService-Info.plist for iOS, into your Unity Assets folder. Create a Data folder under Assets and place the two files there. Note: It is not necessary to create a separate folder under Assets as long as the configuration files are under Assets. It is also recommended to not include those files in your GitHub repository. 
 4. Reopen your Unity project to allow changes to execute.
 5. Download Firebase Unity SDK zip file from [here](https://firebase.google.com/download/unity) and unzip the file.
 6. In Unity project, go to Assets->Import Package->Custom Package. Import any desired Firebase packages. This particular Unity project uses Firebase Storage from the dotnet4 folder.
@@ -19,5 +19,6 @@
 - If you receive the error "Generation of the Firebase Android resource file google-services.xml from Assets/Data/GoogleService-Info.plist failed," go to your Firebase project and create a Realtime Database. Reimport the google-services.json and GoogleService-Info.plist files by downloading them again from the Firebase console and replace them in the Assets folder.
 - Make sure your project identifiers for your Firebase project correctly matches your bundle identifiers for iOS and Android on Unity.
 - When pushing to GitHub, if you receive an error about large files and potentially not being able to commit further changes, make sure you have added Firebase to .gitignore. It is also suggested to .gitignore your configuration files if you want others to set up their own Firebase project to host its configuration and data.     
-- When building for iOS, if your app could not locate configuration file: 'GoogleService-Info.plist', which is needed for your Firebase project, make sure you you add 'GoogleService-Info.plist' to your xCode build folder and double click on that file and make sure your project is included on the Target Membership. Refer to this [issue](https://github.com/firebase/quickstart-ios/issues/5) for more info.
+- When building for iOS, if your app could not locate configuration file: 'GoogleService-Info.plist', which is needed for your Firebase project, make sure you add 'GoogleService-Info.plist' to your Xcode build folder (under the resources folder) and double click on that file and make sure your project is included on the Target Membership. Refer to this [issue](https://github.com/firebase/quickstart-ios/issues/5#issuecomment-309929008) for more info.
+
 
