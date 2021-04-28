@@ -5,7 +5,7 @@
 3. Here you will need to just double click 3 unity packages. Note these all take awhile to import even on high end hardware.:
     1. `FirebaseFirestore.unitypackage`
     2. `FirebaseStorage.unitypackage`
-    3. `FirebaseAuth.unitypackage`
+    3. `FirebaseAuth.unitypackage` (only needed if deploying/writing to FireStore)
 4. Do not enable analytics and you can accept all proposed deletions of obsolete files
 5. You should be able to hit play now :)
 
