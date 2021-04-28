@@ -2,7 +2,10 @@
 0. Open up MoveToCode Unity project if you have not already
 1. Download the Firebase zip folder from [here](https://firebase.google.com/download/unity) and unzip the file.
 2. Navigate to `firebase_unity_sdk -> dotnet4`
-3. Here you will need to just double click 2 unity packages of `FirebaseFirestore.unitypackage`, `FirebaseStorage.unitypackage`, and `FirebaseStorage.unitypackage`. In order to build, you will also want to install `FirebaseAuth.unitypackage`. Note these all take awhile to import even on high end hardware.
+3. Here you will need to just double click 3 unity packages. Note these all take awhile to import even on high end hardware.:
+    1. `FirebaseFirestore.unitypackage`
+    2. `FirebaseStorage.unitypackage`
+    3. `FirebaseAuth.unitypackage`
 4. Do not enable analytics and you can accept all proposed deletions of obsolete files
 5. You should be able to hit play now :)
 
