@@ -1,7 +1,7 @@
 Link: https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases
 
 ## Shortened version
-- [Build iOS](https://github.com/interaction-lab/MoveToCode/wiki/iOS-Build) butL
+- [Build iOS](https://github.com/interaction-lab/MoveToCode/wiki/iOS-Build) but:
   - use Apple developer signing
   - use a unique bundle id
   - use `Archive` option
