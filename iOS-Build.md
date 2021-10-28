@@ -15,13 +15,11 @@ This is a guide on how to build MoveToCode as a mobile app on your iOS device. Y
 10. Next, navigate to the `UnityFramework target`. In `UnityFramework`, under the `Signing and Capabilities` section, update the team for All.
 ![](https://user-images.githubusercontent.com/15292506/112066715-1279fc80-8b24-11eb-8882-eeaf0ad62dd0.png)
 
-11. [This is now fixed under `karen-develop` and will auto add it when building](https://github.com/interaction-lab/MoveToCode/blob/develop-karen/Assets/Editor/FireBaseBuildFix.cs) and willYou will also need to add `GameKit.framework` under `UnityFramework`. Image below is after a failed compilation and then correctly adding `GameKit.framework`
+11. [This is now fixed under `karen-develop` and will auto add it when building](https://github.com/interaction-lab/MoveToCode/blob/develop-karen/Assets/Editor/FireBaseBuildFix.cs) [NO LONGER NEEDED] You will also need to add `GameKit.framework` under `UnityFramework`. Image below is after a failed compilation and then correctly adding `GameKit.framework`
 ![](https://user-images.githubusercontent.com/15292506/112066473-a1d2e000-8b23-11eb-8c0f-4ad5638c3fbe.png)
 
-12. needed to allow permissions for firebase 8.5
+12. Follow this to install `pod` depending on your mac: https://youtu.be/zdv9qE4j-VU
 
-13. Follow this to install `pod` depending on your mac: https://youtu.be/zdv9qE4j-VU
-
-14. Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code by hitting the play button! 
+13. Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code by hitting the play button! 
 
 Note: If the project builds on your iPhone, but your device is unable to open the application, approve the app by going to settings → general → device management
