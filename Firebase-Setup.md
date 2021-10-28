@@ -1,13 +1,14 @@
 # Adding Firebase Unity Packages to Allow for Local Unity Development
 0. Open up MoveToCode Unity project if you have not already
-1. Download the Firebase zip folder from [here](https://firebase.google.com/download/unity) and unzip the file.
+1. Download the Firebase zip folder from [here](https://firebase.google.com/download/unity) (uses 8.5 at time of writing) and unzip the file.
 2. Navigate to `firebase_unity_sdk -> dotnet4`
 3. Here you will need to just double click 3 unity packages. Note these all take awhile to import even on high end hardware.:
     1. `FirebaseFirestore.unitypackage`
     2. `FirebaseStorage.unitypackage`
     3. `FirebaseAuth.unitypackage` (only needed if deploying/writing to FireStore)
 4. Do not enable analytics and you can accept all proposed deletions of obsolete files
-5. You should be able to hit play now :)
+5. You may need to allow permissions for firebase 8.5 cpa or something along those lines, open up your security panel on the mac while Unity is yelling and you and find the "allow firebase" (I forget where it is but if you find it/figure this out please add a picture)
+6. You should be able to hit play now :)
 
 # Adding Firebase to Project
 1. Include “Assets/Data” and “Assets/Firebase” into .gitignore if not there yet. This will ignore some Firebase files that are too large to be pushed to GitHub.
