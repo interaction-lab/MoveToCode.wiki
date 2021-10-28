@@ -19,6 +19,7 @@ This is a guide on how to build MoveToCode as a mobile app on your iOS device. Y
 ![](https://user-images.githubusercontent.com/15292506/112066473-a1d2e000-8b23-11eb-8c0f-4ad5638c3fbe.png)
 
 12. Likely new issue solved here https://github.com/facebook/facebook-sdk-for-unity/issues/504
+needed to allow permissions for firebase 8.5
 
 13. Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code by hitting the play button! 
 
