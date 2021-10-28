@@ -18,6 +18,8 @@ This is a guide on how to build MoveToCode as a mobile app on your iOS device. Y
 11. You will also need to add `GameKit.framework` under `UnityFramework`. Image below is after a failed compilation and then correctly adding `GameKit.framework`
 ![](https://user-images.githubusercontent.com/15292506/112066473-a1d2e000-8b23-11eb-8c0f-4ad5638c3fbe.png)
 
-12. Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code by hitting the play button! 
+12. Likely new issue solved here https://github.com/facebook/facebook-sdk-for-unity/issues/504
+
+13. Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code by hitting the play button! 
 
 Note: If the project builds on your iPhone, but your device is unable to open the application, approve the app by going to settings → general → device management
