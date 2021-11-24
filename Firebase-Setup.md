@@ -11,6 +11,7 @@
 3. Do not enable analytics and you can accept all proposed deletions of obsolete files
 4. You may need to allow permissions for firebase 8.5 cpa or something along those lines, open up your security panel on the mac while Unity is yelling and you and find the "allow firebase" (I forget where it is but if you find it/figure this out please add a picture)
 5. You should be able to hit play now :)
+6. If deploying to phones, you may need to do something for android resolver, not sure how I did it but it fixed; You will need your openjdk to reference correctloy which means you have to uncheck the box in external editor -> oopen jdk and it should automatically be found and then just leave it these are terrible instructions that I will come back to and be very sad
 
 # Adding Firebase to Project
 1. Include “Assets/Data” and “Assets/Firebase” into .gitignore if not there yet. This will ignore some Firebase files that are too large to be pushed to GitHub.
