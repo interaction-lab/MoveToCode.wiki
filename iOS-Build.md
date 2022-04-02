@@ -4,8 +4,8 @@ This is a guide on how to build MoveToCode as a mobile app on your iOS device. Y
 1. In Unity, open the MoveToCode Project and navigate to `File->Build Settings...`
 2. In the `Build Settings Menu`, select your desired scene from the Scenes in `Build` section. If your scene does not appear in the suggestions, you can open it manually and then click the `add open scenes` button
 3. Select `iOS` in the `Platform Menu` and then click on `Build`
-4. Open XCode and either select `Open a project or file` in the starting menu or navigate to `File->Open...`
-5. Follow this to install `pod` depending on your mac: https://youtu.be/zdv9qE4j-VU (`arch -x86_64 pod install` if on M1 Mac and already followed this once). Navigate to your build file and open it with XCode 
+4. Once the build is completed, your `Finder` should open
+5. Inside finder, double click `Unity-iPhone.xcworkspace`
 6. Once you have your project on XCode, you will need to adjust a few quick settings in order to build it on an iOS device
 7. Navigate to the `Signing and Capabilities` menu and select `Unity-IPhone` as your target
 8. Update the team and bundle identifier for All. You can do this by adding characters to the end of the existing Bundle Identifier.
@@ -21,3 +21,8 @@ This is a guide on how to build MoveToCode as a mobile app on your iOS device. Y
 12. Now you are ready to build your program on an iOS device! Connect an iOS device to your computer, select the device you want to build on, and run your code by hitting the play button! 
 
 Note: If the project builds on your iPhone, but your device is unable to open the application, approve the app by going to settings → general → device management
+
+## Deprecated Pod Steps (Prior to 2021.X.X migration)
+After step "Select `iOS` in the `Platform Menu` and then click on `Build`"
+4. Open XCode and either select `Open a project or file` in the starting menu or navigate to `File->Open...`
+5. Follow this to install `pod` depending on your mac: https://youtu.be/zdv9qE4j-VU (`arch -x86_64 pod install` if on M1 Mac and already followed this once). Navigate to your build file and open it with XCode 
