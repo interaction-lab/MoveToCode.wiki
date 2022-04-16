@@ -1,6 +1,6 @@
 ## iOS
 This is a guide on how to build MoveToCode as a mobile app on your iOS device. You will need to have installed Unity and XCode on your current device in order to follow along.
-
+0. looks like there is a firebase/Python2 issue with M1 (https://github.com/techyworm10/firebase-unity-sdk-arm64)
 1. In Unity, open the MoveToCode Project and navigate to `File->Build Settings...`
 2. In the `Build Settings Menu`, select your desired scene from the Scenes in `Build` section. If your scene does not appear in the suggestions, you can open it manually and then click the `add open scenes` button
 3. Select `iOS` in the `Platform Menu` and then click on `Build`
